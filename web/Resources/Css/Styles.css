@@ -1,0 +1,20 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 19 feb. 2026, 16:13:00
+    Author     : Usuario
+*/
+body{
+    background-color: #0984e3;
+}
+.fond{
+    background-color: #636e72;
+    max-width: 50%;
+    max-height: 30%;
+    border-radius: 10px;
+}
+.foro{
+    border-radius: 50px;
+}
